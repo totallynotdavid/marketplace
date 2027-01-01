@@ -7,6 +7,7 @@ export default defineConfig({
     compatibilityDate: "2026-10-01",
     compatibilityFlags: ["nodejs_compat"],
     entrypoint,
+    observability: { enabled: true, redactQueryString: true, issues: { enabled: true } },
     env: {
       DB: bindings.d1({ name: "sentinel" }),
     },
